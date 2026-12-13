@@ -102,11 +102,17 @@ tests/Feature/PaketPasTest.php             tes fitur lewat HTTP
 
 ## Bukti fitur berjalan
 
-Tambahkan tangkapan layar di sini setelah aplikasi dijalankan:
+1. Halaman utama beserta form, tombol contoh, dan tabel daftar paket.
 
-1. `docs/bukti-halaman-utama.png` - halaman utama beserta form dan tabel daftar paket.
-2. `docs/bukti-hasil-12gb.png` - hasil untuk kebutuhan 12 GB: Paket 15 GB, Rp50.000, sisa 3 GB.
-3. `docs/bukti-ditolak-0gb.png` - pesan "Kebutuhan minimal 1 GB." untuk kebutuhan 0 GB.
+   ![Halaman utama PaketPas](docs/bukti-halaman-utama.png)
+
+2. Hasil untuk kebutuhan 12 GB: Paket 15 GB, Rp50.000, sisa kuota 3 GB.
+
+   ![Hasil 12 GB](docs/bukti-hasil-12gb.png)
+
+3. Penolakan untuk kebutuhan 0 GB dengan pesan "Kebutuhan minimal 1 GB.".
+
+   ![Penolakan 0 GB](docs/bukti-ditolak-0gb.png)
 
 ## Tautan demo
 
